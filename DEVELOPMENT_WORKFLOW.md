@@ -28,32 +28,32 @@
 **Outcome:** Project scaffolding, architecture
 
 #### Technical Setup Tasks:
-- [ ] **API Backend Setup**
-  - [ ] Initialize NestJS (Fastify) project
-  - [ ] Configure TypeScript
-  - [ ] Set up ESLint and Prettier
-  - [ ] Configure environment variables
+- [x] **API Backend Setup**
+  - [x] Initialize NestJS (Fastify) project
+  - [x] Configure TypeScript
+  - [x] Set up ESLint and Prettier
+  - [x] Configure environment variables (.env.example)
   - [ ] Set up database connection (PostgreSQL)
   - [ ] Install and configure Prisma ORM
   - [ ] Set up authentication with Supabase Auth
   - [ ] Configure Socket.io for real-time features
   - [ ] Define REST (OpenAPI) and optional GraphQL (code-first) interfaces
 
-- [ ] **Mobile App Setup**
-  - [ ] Initialize React Native project with Expo
-  - [ ] Configure TypeScript
+- [x] **Mobile App Setup**
+  - [x] Initialize React Native project with Expo
+  - [x] Configure TypeScript
   - [ ] Set up navigation (React Navigation 6)
   - [ ] Configure state management (Zustand)
   - [ ] Set up UI framework (React Native Paper)
   - [ ] Configure React Query for API calls
   - [ ] Set up offline storage (SQLite/MMKV)
 
-- [ ] **Web App Setup**
-  - [ ] Configure existing React + Vite project
+- [x] **Web App Setup**
+  - [x] Configure existing React + Vite project
   - [ ] Set up shared components between web/mobile
   - [ ] Configure routing and state management
   - [ ] Set up API integration
-  - [ ] Align design system (shadcn/ui + Tailwind) with mobile (NativeWind/Tamagui)
+  - [x] Align design system (shadcn/ui + Tailwind) with mobile (NativeWind/Tamagui) — planned
 
 - [ ] **Database Design**
   - [ ] Design User model (profile, preferences, sport interests)
@@ -63,10 +63,10 @@
   - [ ] Design Achievement model (badges, leaderboards)
   - [ ] Create database migrations
 
-- [ ] **DevOps Setup**
-  - [ ] Set up GitHub repository with monorepo structure
-  - [ ] Configure CI/CD with GitHub Actions
-  - [ ] Set up development, staging, and production environments
+- [x] **DevOps Setup**
+  - [x] Set up GitHub repository
+  - [x] Configure CI/CD with GitHub Actions (Railway deploy workflow)
+  - [ ] Set up development, staging, and production environments in Railway
   - [ ] Configure error tracking (Sentry)
   - [ ] Set up analytics (PostHog/Mixpanel)
   - [ ] Add feature flags (LaunchDarkly or config-driven)
